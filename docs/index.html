@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MapsLab: maps and data for land</title>
+<meta name="description" content="Six works by MapsLab, Sofia: a national parcel map, land reports, farm checks by satellite, a drone survey, a building count and an open coordinate library.">
+<link rel="canonical" href="https://tlubenov.github.io/tlubenov/">
+<link rel="alternate" hreflang="en" href="https://tlubenov.github.io/tlubenov/">
+<link rel="alternate" hreflang="bg" href="https://tlubenov.github.io/tlubenov/bg/">
+<link rel="alternate" hreflang="x-default" href="https://tlubenov.github.io/tlubenov/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MapsLab: maps and data for land">
+<meta property="og:description" content="Six works by MapsLab, Sofia: a national parcel map, land reports, farm checks by satellite, a drone survey, a building count and an open coordinate library.">
+<meta property="og:url" content="https://tlubenov.github.io/tlubenov/">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://tlubenov.github.io/tlubenov/assets/img/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0c2a22">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/sofia-sans-condensed.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="https://www.mapslab.io/"><picture><source srcset="assets/logo-dark.svg" media="(prefers-color-scheme: dark)"><img src="assets/logo-light.svg" alt="MapsLab" width="137" height="36"></picture></a>
+  <nav>
+    <a href="#works">Works</a>
+    <a href="#code">Open code</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="lang" href="bg/" lang="bg" hreflang="bg">Български</a>
+</header>
+<main id="main">
+  <section class="intro">
+    <h1><span>Maps and data for land.</span> <span>See what we built.</span></h1>
+    <p>MapsLab is a land-data practice in Sofia, led by Todor Lubenov. These are six of our works as they stand in December 2026. Each key figure has its source and date.</p>
+  </section>
+  <nav class="field" aria-label="Six works, choose one">
+    <ul>
+      <li><a href="#map"><img src="assets/img/strip-map.webp" alt=""><span>National map</span></a></li>
+      <li><a href="#lms"><img src="assets/img/strip-lms-en.webp" alt=""><span>LMS.bg</span></a></li>
+      <li><a href="#agromonitor"><img src="assets/img/strip-agro.webp" alt=""><span>AgroMonitor</span></a></li>
+      <li><a href="#razgrad"><img src="assets/img/strip-razgrad.webp" alt=""><span>Razgrad in 3D</span></a></li>
+      <li><a href="#urbancensus"><img src="assets/img/strip-urban.webp" alt=""><span>UrbanCensus</span></a></li>
+      <li><a href="#coordinates"><img src="assets/img/strip-zones.svg" alt=""><span>1970 coordinates</span></a></li>
+    </ul>
+  </nav>
+  <section class="works" id="works" aria-label="Works">
+    <article class="work" id="map">
+      <div class="work-text">
+        <h2><picture><source srcset="assets/maps-mark-dark.svg" media="(prefers-color-scheme: dark)"><img src="assets/maps-mark.svg" alt="" height="30"></picture>National parcel map</h2>
+        <p>Bulgaria's cadastre, farm blocks, aerial imagery and terrain come in different formats and projections. We joined them into one map of the whole country.</p>
+        <p>Click a parcel to see its record, or colour the map by ownership or land use. The vector map is a single 2.6 GB file that the browser reads directly, so there is no tile server to run.</p>
+        <p class="work-figure"><strong>10.8M</strong> farmland parcels with data
+          <small>cadastre · as of 10.2026 · 28 oblasts</small></p>
+        <ul class="links">
+          <li><a href="https://bulgaria.mapslab.io/">Open the map</a></li>
+        </ul>
+      </div>
+      <a class="shot" href="https://bulgaria.mapslab.io/"><img src="assets/img/map.webp" alt="The national map over farmland: strip parcels coloured by ownership, a village and a wooded river valley" width="1600" height="1000"></a>
+    </article>
+    <article class="work" id="lms">
+      <div class="work-text">
+        <h2><picture><source srcset="assets/lms-mark-dark.svg" media="(prefers-color-scheme: dark)"><img src="assets/lms-mark.svg" alt="" height="30"></picture>LMS.bg</h2>
+        <p>Check the land before you buy it. Cadastre, protected zones, environmental procedures, auctions, rent and price sit in separate registers. LMS.bg puts them in one report about one parcel, each fact with its source and date.</p>
+        <p>Two of its maps are open to everyone: the auctions of the private bailiffs and the environmental procedures.</p>
+        <p class="work-figure"><strong>46,434</strong> environmental procedures you can search
+          <small>МОСВ registers · moew.lms.bg · 31.12.2026</small></p>
+        <ul class="links">
+          <li><a href="https://lms.bg/en/">Open LMS.bg</a></li>
+          <li><a href="https://bcpea.lms.bg/">Map of auctions</a></li>
+          <li><a href="https://moew.lms.bg/">Map of procedures</a></li>
+        </ul>
+      </div>
+      <a class="shot" href="https://lms.bg/en/"><img src="assets/img/lms-en.webp" alt="LMS.bg home page with a map of average farmland rent by region" width="1600" height="1000" loading="lazy"></a>
+    </article>
+    <article class="work" id="agromonitor">
+      <div class="work-text">
+        <h2><picture><source srcset="assets/agro-mark-dark.svg" media="(prefers-color-scheme: dark)"><img src="assets/agro-mark.svg" alt="" height="30"></picture>AgroMonitor</h2>
+        <p>ДФЗ, Bulgaria's State Fund Agriculture, checks subsidised fields by satellite. Many farms learn about a problem when it is already a penalty.</p>
+        <p>AgroMonitor looks at the same Sentinel images earlier. It shows which parcels may be flagged, why, and by when to act. Three of its checks are still being tested on real cases.</p>
+        <p class="work-figure"><strong>13</strong> conditions ДФЗ monitors by satellite
+          <small>agromonitor.bg · as of 12.2026</small></p>
+        <ul class="links">
+          <li><a href="https://agromonitor.bg/en/">Open AgroMonitor</a></li>
+        </ul>
+      </div>
+      <a class="shot" href="https://agromonitor.bg/en/"><img src="assets/img/agro-en.webp" alt="AgroMonitor home page: one field near Dobrich seen from Sentinel-2 over five years" width="1600" height="1000" loading="lazy"></a>
+    </article>
+    <article class="work" id="razgrad">
+      <div class="work-text">
+        <h2><picture><source srcset="assets/drone-mark-dark.svg" media="(prefers-color-scheme: dark)"><img src="assets/drone-mark.svg" alt="" height="30"></picture>Razgrad landfill in 3D</h2>
+        <p>We surveyed the regional landfill near Razgrad by drone and put the result in the browser, about 40 ha in all.</p>
+        <p>Switch between photo, relief, contours and control points, or draw a line anywhere to get its height profile. Surveys like this one are the work of DroneKarta.</p>
+        <p class="work-figure"><strong>501</strong> photos and 11 control points
+          <small>drone survey · as of 25.11.2026</small></p>
+        <ul class="links">
+          <li><a href="https://raz-depo.mapslab.io/razgrad-depo?lang=en">Open the 3D map</a></li>
+          <li><a href="https://dronekarta.com/en/">Open DroneKarta</a></li>
+        </ul>
+      </div>
+      <a class="shot" href="https://raz-depo.mapslab.io/razgrad-depo?lang=en"><img src="assets/img/razgrad-en.webp" alt="Drone photo of the landfill in the 3D web map, with its layers and height profile tool" width="1600" height="1000" loading="lazy"></a>
+    </article>
+    <article class="work" id="urbancensus">
+      <div class="work-text">
+        <h2><picture><source srcset="assets/urban-mark-dark.svg" media="(prefers-color-scheme: dark)"><img src="assets/urban-mark.svg" alt="" height="30"></picture>UrbanCensus</h2>
+        <p>Census figures arrive once a decade, while cities change every month. UrbanCensus counts a city building by building: footprints, floors, dwellings and estimated residents, from imagery, the cadastre and census results.</p>
+        <p>The numbers in the picture are invented, to show what a block profile looks like.</p>
+        <p class="work-figure work-figure--word"><strong>In development</strong> not on sale yet
+          <small>urbancensus.com · as of 12.2026</small></p>
+        <ul class="links">
+          <li><a href="https://urbancensus.com/en/">Open UrbanCensus</a></li>
+        </ul>
+      </div>
+      <a class="shot" href="https://urbancensus.com/en/"><img src="assets/img/urban-en.webp" alt="UrbanCensus home page with a drawn city block and an example profile with invented data" width="1600" height="1000" loading="lazy"></a>
+    </article>
+    <article class="work" id="coordinates">
+      <div class="work-text">
+        <h2><picture><source srcset="assets/maps-mark-dark.svg" media="(prefers-color-scheme: dark)"><img src="assets/maps-mark.svg" alt="" height="30"></picture>The 1970 coordinate system, recovered</h2>
+        <p>Bulgaria's 1970 coordinate system has four zones, and its defining parameters were never published. That makes older data hard to place on a modern map.</p>
+        <p>We recovered the conversion to and from BGS2005 out of the data itself and released it as an open Python library, with its accuracy and its limits written down.</p>
+        <p class="work-figure"><strong>0.14–0.61 mm</strong> median error against the cadastre agency&#x27;s own tool
+          <small>grid model, four zones · independent points · 09.2026</small></p>
+        <ul class="links">
+          <li><a href="https://github.com/tlubenov/bgs2005-to-bg1970-crs">See the code</a></li>
+        </ul>
+      </div>
+      <a class="shot" href="https://github.com/tlubenov/bgs2005-to-bg1970-crs"><img src="assets/img/zones.svg" alt="Map of Bulgaria&#x27;s four 1970-system zones, K3, K5, K7 and K9, with a grid of points" width="1600" height="1000" loading="lazy"></a>
+    </article>
+  </section>
+  <section class="clients">
+    <h2>For wind, solar and battery developers</h2>
+    <div>
+      <p>Access roads for an 18-turbine wind park in north-east Bulgaria: the network we proposed is about 40% shorter than the one in the existing transport study. We delivered reports in Bulgarian and English and a web map.</p>
+      <small>MapsLab Engineering · 2026 · concept level</small>
+      <ul class="links"><li><a href="https://www.mapslab.io/#engineering">See the studies we offer</a></li></ul>
+    </div>
+  </section>
+  <section class="code" id="code">
+    <div>
+      <h2>Open code</h2>
+      <p>Most of our code is private, because it runs products and client work. These three projects are public.</p>
+    </div>
+    <ul>
+      <li><a href="https://github.com/tlubenov/bgs2005-to-bg1970-crs">bgs2005-to-bg1970-crs</a><p>Python library and command line tool that converts coordinates between BGS2005 and the four zones of the 1970 system.</p></li>
+      <li><a href="https://github.com/tlubenov/urbancensus-editor">urbancensus-editor</a><p>Map editor for trees and green areas, built on OpenStreetMap's iD. Cadastre outlines stay locked, rules are checked while you draw, and points come in from BGS2005 files.</p></li>
+      <li><a href="https://github.com/tlubenov/bg-ekatte-lib">bg-ekatte-lib</a><p>Bulgaria's settlements with their EKATTE codes and map extents, as Parquet and Feather tables. Data from January 2023.</p></li>
+    </ul>
+  </section>
+  <section class="contact" id="contact">
+    <h2>Tell us the place and what you need to decide.</h2>
+    <p>Send a short message through the form on mapslab.io. We reply by email.</p>
+    <p class="contact-go"><a class="button" href="https://www.mapslab.io/#interest">Write to us</a> <a href="https://www.linkedin.com/in/todorlubenov">LinkedIn</a> <a href="https://github.com/tlubenov">GitHub</a></p>
+  </section>
+</main>
+<footer>
+  <p>Pictures: our own live pages, captured on 31 December 2026. Map data: cadastre АГКК; farm blocks and aerial photo МЗХ; © OpenStreetMap contributors, © OpenMapTiles, OpenFreeMap; modified Copernicus Sentinel data 2022–2026; rents НСИ; boundaries © EuroGeographics.</p>
+  <p>© 2026 MapsLab</p>
+</footer>
+</body>
+</html>

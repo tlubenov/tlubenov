@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MapsLab: карти и данни за земята</title>
+<meta name="description" content="Шест работи на MapsLab, София: национална карта на имотите, справки за земя, сателитна проверка на парцели, заснемане с дрон, преброяване на сгради и отворена библиотека за координати.">
+<link rel="canonical" href="https://tlubenov.github.io/tlubenov/bg/">
+<link rel="alternate" hreflang="en" href="https://tlubenov.github.io/tlubenov/">
+<link rel="alternate" hreflang="bg" href="https://tlubenov.github.io/tlubenov/bg/">
+<link rel="alternate" hreflang="x-default" href="https://tlubenov.github.io/tlubenov/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MapsLab: карти и данни за земята">
+<meta property="og:description" content="Шест работи на MapsLab, София: национална карта на имотите, справки за земя, сателитна проверка на парцели, заснемане с дрон, преброяване на сгради и отворена библиотека за координати.">
+<meta property="og:url" content="https://tlubenov.github.io/tlubenov/bg/">
+<meta property="og:locale" content="bg_BG">
+<meta property="og:image" content="https://tlubenov.github.io/tlubenov/assets/img/og-bg.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0c2a22">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/sofia-sans-condensed.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Към съдържанието</a>
+<header class="top">
+  <a class="logo" href="https://www.mapslab.io/bg/"><picture><source srcset="../assets/logo-dark.svg" media="(prefers-color-scheme: dark)"><img src="../assets/logo-light.svg" alt="MapsLab" width="137" height="36"></picture></a>
+  <nav>
+    <a href="#works">Работи</a>
+    <a href="#code">Отворен код</a>
+    <a href="#contact">Контакт</a>
+  </nav>
+  <a class="lang" href="../" lang="en" hreflang="en">English</a>
+</header>
+<main id="main">
+  <section class="intro">
+    <h1><span>Карти и данни за земята.</span> <span>Вижте какво изградихме.</span></h1>
+    <p>MapsLab е практика за данни за земята в София, водена от Тодор Любенов. Това са шест от работите ни към декември 2026 г. Всяко основно число е с източник и дата.</p>
+  </section>
+  <nav class="field" aria-label="Шест работи, изберете една">
+    <ul>
+      <li><a href="#map"><img src="../assets/img/strip-map.webp" alt=""><span>Национална карта</span></a></li>
+      <li><a href="#lms"><img src="../assets/img/strip-lms-bg.webp" alt=""><span>LMS.bg</span></a></li>
+      <li><a href="#agromonitor"><img src="../assets/img/strip-agro.webp" alt=""><span>AgroMonitor</span></a></li>
+      <li><a href="#razgrad"><img src="../assets/img/strip-razgrad.webp" alt=""><span>Разград в 3D</span></a></li>
+      <li><a href="#urbancensus"><img src="../assets/img/strip-urban.webp" alt=""><span>UrbanCensus</span></a></li>
+      <li><a href="#coordinates"><img src="../assets/img/strip-zones.svg" alt=""><span>Координати 1970</span></a></li>
+    </ul>
+  </nav>
+  <section class="works" id="works" aria-label="Работи">
+    <article class="work" id="map">
+      <div class="work-text">
+        <h2><picture><source srcset="../assets/maps-mark-dark.svg" media="(prefers-color-scheme: dark)"><img src="../assets/maps-mark.svg" alt="" height="30"></picture>Национална карта на имотите</h2>
+        <p>Кадастърът, физическите блокове, ортофотото и релефът на България идват в различни формати и проекции. Обединихме ги в една карта на цялата страна.</p>
+        <p>Кликнете имот, за да видите записа му, или оцветете картата по собственост или начин на ползване. Векторната карта е един файл от 2,6 GB, който браузърът чете директно, без сървър за тайлове.</p>
+        <p class="work-figure"><strong>10,8 млн.</strong> земеделски имота с данни
+          <small>кадастър · към 10.2026 · 28 области</small></p>
+        <ul class="links">
+          <li><a href="https://bulgaria.mapslab.io/">Отворете картата</a></li>
+        </ul>
+      </div>
+      <a class="shot" href="https://bulgaria.mapslab.io/"><img src="../assets/img/map.webp" alt="Националната карта над земеделска земя: ивици имоти, оцветени по собственост, село и залесена речна долина" width="1600" height="1000"></a>
+    </article>
+    <article class="work" id="lms">
+      <div class="work-text">
+        <h2><picture><source srcset="../assets/lms-mark-dark.svg" media="(prefers-color-scheme: dark)"><img src="../assets/lms-mark.svg" alt="" height="30"></picture>LMS.bg</h2>
+        <p>Проверете имота, преди да го купите. Кадастър, защитени зони, процедури по ОВОС и ЕО, търгове, рента и цена стоят в отделни регистри. LMS.bg ги събира в една справка за имота, всеки факт с източник и дата.</p>
+        <p>Две от картите са отворени за всички: търговете на частните съдебни изпълнители и процедурите по ОВОС и ЕО.</p>
+        <p class="work-figure"><strong>46 434</strong> процедури по ОВОС и ЕО, в които можете да търсите
+          <small>регистри на МОСВ · moew.lms.bg · 31.12.2026</small></p>
+        <ul class="links">
+          <li><a href="https://lms.bg/">Отворете LMS.bg</a></li>
+          <li><a href="https://bcpea.lms.bg/">Карта на търговете</a></li>
+          <li><a href="https://moew.lms.bg/">Карта на процедурите</a></li>
+        </ul>
+      </div>
+      <a class="shot" href="https://lms.bg/"><img src="../assets/img/lms-bg.webp" alt="Началната страница на LMS.bg с карта на средната рента по райони" width="1600" height="1000" loading="lazy"></a>
+    </article>
+    <article class="work" id="agromonitor">
+      <div class="work-text">
+        <h2><picture><source srcset="../assets/agro-mark-dark.svg" media="(prefers-color-scheme: dark)"><img src="../assets/agro-mark.svg" alt="" height="30"></picture>AgroMonitor</h2>
+        <p>ДФЗ проверява със сателит парцелите, за които се получават субсидии. Много стопанства научават за проблем, когато той вече е санкция.</p>
+        <p>AgroMonitor гледа същите снимки на Sentinel по-рано. Показва кои парцели може да получат флаг, защо и до кога да действате. Три от проверките още се изпитват върху истински случаи.</p>
+        <p class="work-figure"><strong>13</strong> условия, които ДФЗ следи със сателит
+          <small>agromonitor.bg · към 12.2026</small></p>
+        <ul class="links">
+          <li><a href="https://agromonitor.bg/">Отворете AgroMonitor</a></li>
+        </ul>
+      </div>
+      <a class="shot" href="https://agromonitor.bg/"><img src="../assets/img/agro-bg.webp" alt="Началната страница на AgroMonitor: една нива край Добрич от Sentinel-2 за пет години" width="1600" height="1000" loading="lazy"></a>
+    </article>
+    <article class="work" id="razgrad">
+      <div class="work-text">
+        <h2><picture><source srcset="../assets/drone-mark-dark.svg" media="(prefers-color-scheme: dark)"><img src="../assets/drone-mark.svg" alt="" height="30"></picture>Депо Разград в 3D</h2>
+        <p>Заснехме с дрон регионалното депо край Разград, около 40 ха, и сложихме резултата в браузъра.</p>
+        <p>Превключвайте между снимка, релеф, хоризонтали и контролни точки или начертайте линия където и да е, за да видите височинния ѝ профил. Такива заснемания правим с DroneKarta.</p>
+        <p class="work-figure"><strong>501</strong> снимки и 11 контролни точки
+          <small>заснемане с дрон · към 25.11.2026</small></p>
+        <ul class="links">
+          <li><a href="https://raz-depo.mapslab.io/razgrad-depo?lang=bg">Отворете 3D картата</a></li>
+          <li><a href="https://dronekarta.com/">Отворете DroneKarta</a></li>
+        </ul>
+      </div>
+      <a class="shot" href="https://raz-depo.mapslab.io/razgrad-depo?lang=bg"><img src="../assets/img/razgrad-bg.webp" alt="Снимка от дрон на депото в 3D уеб картата, със слоевете и инструмента за височинен профил" width="1600" height="1000" loading="lazy"></a>
+    </article>
+    <article class="work" id="urbancensus">
+      <div class="work-text">
+        <h2><picture><source srcset="../assets/urban-mark-dark.svg" media="(prefers-color-scheme: dark)"><img src="../assets/urban-mark.svg" alt="" height="30"></picture>UrbanCensus</h2>
+        <p>Данните от преброяването излизат веднъж на десет години, а градовете се променят всеки месец. UrbanCensus брои града сграда по сграда: застроена площ, етажи, жилища и оценка на жителите, от снимки, кадастър и резултати от преброяването.</p>
+        <p>Числата на изображението са измислени и показват как изглежда профил на квартал.</p>
+        <p class="work-figure work-figure--word"><strong>В разработка</strong> още не се продава
+          <small>urbancensus.com · към 12.2026</small></p>
+        <ul class="links">
+          <li><a href="https://urbancensus.com/">Отворете UrbanCensus</a></li>
+        </ul>
+      </div>
+      <a class="shot" href="https://urbancensus.com/"><img src="../assets/img/urban-bg.webp" alt="Началната страница на UrbanCensus с нарисуван квартал и примерен профил с измислени данни" width="1600" height="1000" loading="lazy"></a>
+    </article>
+    <article class="work" id="coordinates">
+      <div class="work-text">
+        <h2><picture><source srcset="../assets/maps-mark-dark.svg" media="(prefers-color-scheme: dark)"><img src="../assets/maps-mark.svg" alt="" height="30"></picture>Координатна система 1970, възстановена</h2>
+        <p>Координатна система 1970 има четири зони, а параметрите ѝ никога не са публикувани. Затова по-старите данни трудно се наместват върху съвременна карта.</p>
+        <p>Възстановихме преобразуването от и към БГС2005 от самите данни и го издадохме като отворена библиотека на Python, с описана точност и ограничения.</p>
+        <p class="work-figure"><strong>0,14–0,61 мм</strong> медианна грешка спрямо инструмента на АГКК
+          <small>модел с мрежа, четири зони · независими точки · 09.2026</small></p>
+        <ul class="links">
+          <li><a href="https://github.com/tlubenov/bgs2005-to-bg1970-crs">Вижте кода</a></li>
+        </ul>
+      </div>
+      <a class="shot" href="https://github.com/tlubenov/bgs2005-to-bg1970-crs"><img src="../assets/img/zones.svg" alt="Карта на четирите зони на система 1970 в България, К3, К5, К7 и К9, с мрежа от точки" width="1600" height="1000" loading="lazy"></a>
+    </article>
+  </section>
+  <section class="clients">
+    <h2>За инвеститори във вятърни, фотоволтаични и батерийни паркове</h2>
+    <div>
+      <p>Пътен достъп за вятърен парк с 18 турбини в Североизточна България: предложената от нас мрежа е с около 40% по-къса от тази в съществуващото транспортно проучване. Предадохме доклади на български и английски и уеб карта.</p>
+      <small>MapsLab Engineering · 2026 · концептуално ниво</small>
+      <ul class="links"><li><a href="https://www.mapslab.io/bg/#engineering">Вижте проучванията, които предлагаме</a></li></ul>
+    </div>
+  </section>
+  <section class="code" id="code">
+    <div>
+      <h2>Отворен код</h2>
+      <p>Повечето ни код е частен, защото с него работят продуктите и проектите за клиенти. Тези три проекта са публични.</p>
+    </div>
+    <ul>
+      <li><a href="https://github.com/tlubenov/bgs2005-to-bg1970-crs">bgs2005-to-bg1970-crs</a><p>Библиотека на Python и инструмент за командния ред, които преобразуват координати между БГС2005 и четирите зони на система 1970.</p></li>
+      <li><a href="https://github.com/tlubenov/urbancensus-editor">urbancensus-editor</a><p>Редактор на карти за дървета и зелени площи, изграден върху iD на OpenStreetMap. Контурите от кадастъра са заключени, правилата се проверяват, докато чертаете, а точки се внасят от файлове в БГС2005.</p></li>
+      <li><a href="https://github.com/tlubenov/bg-ekatte-lib">bg-ekatte-lib</a><p>Населените места в България с кодовете им по ЕКАТТЕ и обхвата им на картата, като таблици Parquet и Feather. Данни от януари 2023 г.</p></li>
+    </ul>
+  </section>
+  <section class="contact" id="contact">
+    <h2>Кажете ни мястото и какво трябва да решите.</h2>
+    <p>Изпратете кратко съобщение през формата на mapslab.io. Отговаряме по имейл.</p>
+    <p class="contact-go"><a class="button" href="https://www.mapslab.io/bg/#interest">Пишете ни</a> <a href="https://www.linkedin.com/in/todorlubenov">LinkedIn</a> <a href="https://github.com/tlubenov">GitHub</a></p>
+  </section>
+</main>
+<footer>
+  <p>Изображения: нашите страници на живо, заснети на 31 декември 2026 г. Данни за картите: кадастър АГКК; физически блокове и ортофото МЗХ; © участниците в OpenStreetMap, © OpenMapTiles, OpenFreeMap; променени данни от Copernicus Sentinel 2022–2026; ренти НСИ; граници © EuroGeographics.</p>
+  <p>© 2026 MapsLab</p>
+</footer>
+</body>
+</html>
